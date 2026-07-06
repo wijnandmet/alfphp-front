@@ -2,13 +2,18 @@
 My own PHP framework (small and simple)
 
 ### Open Tasks
-- [ ] Models/database-systeem --> tabellen in model zetten :-)
-- [ ] JS inladen
+- [ ] Models/database-systeem
+  - SELECT (models)
+  - SAVE (INSERT/UPDATE)
+  - DELETE
+- [ ] php toolman database:update aanmaken (ipv migrations)
+- [ ] assets inladen
 - [ ] Validatie
-- [ ] View-templates
+- [ ] View-templates --> TWIG!
 - [ ] Route-groups
 - [ ] Middleware (oid?)
 - [ ] Files opslaan / bekijken
+- [ ] pagination ->limit(\$perPage, (\$currentPage - 1) * \$perPage);
 - [ ] ...
 
 ### Completed Tasks

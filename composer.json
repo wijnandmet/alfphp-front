@@ -22,5 +22,15 @@
   "require": {
     "php": "^8.4",
     "wijnandmet/alfphp-framework": "dev-master"
+  },
+  "scripts": {
+    "pre-install-cmd": [
+      "Composer\\Config::disableProcessTimeout",
+      "@php -r \"is_dir('vendor/wijnandmet/alfphp-framework') && exec('rm -rf vendor/wijnandmet/alfphp-framework');\""
+    ],
+    "pre-update-cmd": [
+      "Composer\\Config::disableProcessTimeout",
+      "@php -r \"is_dir('vendor/wijnandmet/alfphp-framework') && exec('rm -rf vendor/wijnandmet/alfphp-framework');\""
+    ]
   }
 }

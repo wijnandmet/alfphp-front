@@ -6,10 +6,10 @@ use ALF\Database\Model;
 
 class TestModel extends Model
 {
-    private string $table = 'tests';
+    public string $table = 'tests';
 
     private array $columns = [
-        'title' => ['type' => 'varchar', 'maxlength' => 255, 'minlength' => 0, 'nullable' => false, 'default' => null],
+        'title' => ['type' => 'varchar', 'maxlength' => 255, 'minlength' => 0, 'nullable' => true, 'default' => null],
     ];
 
     public function category() {
