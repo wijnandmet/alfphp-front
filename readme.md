@@ -3,9 +3,9 @@ My own PHP framework (small and simple)
 
 ### Open Tasks
 - [ ] Models/database-systeem
-  - SELECT (models)
-  - SAVE (INSERT/UPDATE)
-  - DELETE
+  - [X] SELECT (models)
+  - [ ] SAVE (INSERT/UPDATE)
+  - [ ] DELETE
 - [ ] php toolman database:update aanmaken (ipv migrations)
 - [ ] assets inladen
 - [ ] Validatie

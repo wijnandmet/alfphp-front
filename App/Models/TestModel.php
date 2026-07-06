@@ -8,7 +8,7 @@ class TestModel extends Model
 {
     public string $table = 'tests';
 
-    private array $columns = [
+    public array $columns = [
         'title' => ['type' => 'varchar', 'maxlength' => 255, 'minlength' => 0, 'nullable' => true, 'default' => null],
     ];
 

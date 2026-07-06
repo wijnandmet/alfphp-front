@@ -9,8 +9,7 @@ class TestController {
 
 		$r = (new Query(TestModel::class))->where('title', '%e%', 'LIKE')->where('title', 'appel')->get();
 
-		debug($r);
 
-        return 'hoi';
+        return view('index')->with(['results' => $r])->render();
     }
 }

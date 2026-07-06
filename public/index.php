@@ -9,7 +9,7 @@ try {
     echo Route::load();
 } catch (Exception $exception) {
     http_response_code(404);
-    echo View::load('errors/404.php')->with(['error' => exception_to_error($exception)])->render();
+    echo view('errors/404')->with(['error' => exception_to_error($exception)])->render();
     exit;
 }
 
