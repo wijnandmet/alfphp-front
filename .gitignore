@@ -1,6 +1,11 @@
 .env
 .idea/
 
+storage/
+
+public/vite
+public/build
+
 vendor
 composer.lock
 

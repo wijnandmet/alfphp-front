@@ -1,0 +1,39 @@
+{
+  "name": "alfphp",
+  "version": "1.0.0",
+  "description": "My own PHP framework (small and simple)",
+  "main": "vite.config.js",
+  "devDependencies": {
+    "dotenv": "^17.4.2",
+    "vite": "^8.1.3"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "detect-libc": "^2.1.2",
+    "fdir": "^6.5.0",
+    "lightningcss": "^1.32.0",
+    "lightningcss-win32-x64-msvc": "^1.32.0",
+    "nanoid": "^3.3.15",
+    "picocolors": "^1.1.1",
+    "picomatch": "^4.0.5",
+    "postcss": "^8.5.16",
+    "rolldown": "^1.1.4",
+    "source-map-js": "^1.2.1",
+    "tinyglobby": "^0.2.17"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wijnandmet/alfphp.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/wijnandmet/alfphp/issues"
+  },
+  "homepage": "https://github.com/wijnandmet/alfphp#readme"
+}

@@ -7,7 +7,7 @@ use App\Models\TestModel;
 class TestController {
     public function index():string {
 
-		$r = (new Query(TestModel::class))->where('title', '%e%', 'LIKE')->where('title', 'appel')->get();
+		$r = (new Query(TestModel::class))->where('title', '%e%', 'LIKE')->get();
 
 
         return view('index')->with(['results' => $r])->render();

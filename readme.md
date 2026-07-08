@@ -3,20 +3,20 @@ My own PHP framework (small and simple)
 
 ### Open Tasks
 - [ ] Models/database-systeem
-  - [X] SELECT (models)
+  - [x] SELECT (models)
   - [ ] SAVE (INSERT/UPDATE)
   - [ ] DELETE
 - [ ] php toolman database:update aanmaken (ipv migrations)
-- [ ] assets inladen
+- [ ] assets inladen (VITE?)
 - [ ] Validatie
-- [ ] View-templates --> TWIG!
+- [ ] CSRF-tokens
 - [ ] Route-groups
 - [ ] Middleware (oid?)
-- [ ] Files opslaan / bekijken
+- [ ] Files opslaan / bekijken / download
 - [ ] pagination ->limit(\$perPage, (\$currentPage - 1) * \$perPage);
-- [ ] ...
 
 ### Completed Tasks
 - [x] Routes (basis)
 - [x] Views (basis)
 - [x] Languages
+- [x] View-templates --> TWIG!

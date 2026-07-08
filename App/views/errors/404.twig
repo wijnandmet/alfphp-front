@@ -31,6 +31,7 @@
     {% if (env('DEBUG')) %}
         <p>{{ error.message }} </p>
 
+        {{ debug(error) }}
         {% if (error.trace) %}
             <h2>Trace</h2>
             <table>
@@ -43,7 +44,7 @@
                 <tbody>
                 {% for e in error.trace %}
                     <tr>
-                        <td>{{{ e.file }}</td>
+                        <td>{{ e.file }}</td>
                         <td>({{ e.line }})</td>
                     </tr>
                 {%  endfor %}

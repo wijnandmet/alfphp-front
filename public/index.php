@@ -1,15 +1,21 @@
 <?php
-use ALF\View;
+declare(strict_types=1);
+
 use ALF\Route;
+use ALF\Languages;
 
 try {
-    require_once './vendor/autoload.php';
+    require_once 'vendor/autoload.php';
     env(null, parse_ini_file('.env'));
-    \ALF\Languages::load();
+    Languages::load();
     echo Route::load();
 } catch (Exception $exception) {
     http_response_code(404);
-    echo view('errors/404')->with(['error' => exception_to_error($exception)])->render();
+	if (function_exists('view')) {
+    	echo view('errors/404')->with(['error' => exception_to_error($exception)])->render();
+	} else {
+		echo $exception->getMessage();
+	}
     exit;
 }
 
