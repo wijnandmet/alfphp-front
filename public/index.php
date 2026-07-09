@@ -10,12 +10,8 @@ try {
     Languages::load();
     echo Route::load();
 } catch (Exception $exception) {
-    http_response_code(404);
-	if (function_exists('view')) {
-    	echo view('errors/404')->with(['error' => exception_to_error($exception)])->render();
-	} else {
-		echo $exception->getMessage();
-	}
+	http_response_code(404);
+   	echo view('errors/404')->with(['error' => exception_to_error($exception)])->render();
     exit;
 }
 

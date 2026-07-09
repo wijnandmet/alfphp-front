@@ -7,7 +7,6 @@ My own PHP framework (small and simple)
   - [ ] SAVE (INSERT/UPDATE)
   - [ ] DELETE
 - [ ] php toolman database:update aanmaken (ipv migrations)
-- [ ] assets inladen (VITE?)
 - [ ] Validatie
 - [ ] CSRF-tokens
 - [ ] Route-groups
@@ -20,3 +19,4 @@ My own PHP framework (small and simple)
 - [x] Views (basis)
 - [x] Languages
 - [x] View-templates --> TWIG!
+- [x] Vite gebruiken

@@ -31,7 +31,6 @@
     {% if (env('DEBUG')) %}
         <p>{{ error.message }} </p>
 
-        {{ debug(error) }}
         {% if (error.trace) %}
             <h2>Trace</h2>
             <table>
