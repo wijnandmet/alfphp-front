@@ -15,7 +15,8 @@ $options = [
     'make:module',
     'make:database-update',
     'database:update',
-    'database:reverse-last-update'
+    'database:reverse-last-update',
+    'route:list'
 ];
 
 $result = false;

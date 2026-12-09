@@ -11,7 +11,7 @@
         <div>
             {% for result in results %}
 
-                <a href="/test/{{ result.id }}">{{ result.title }}</a> <a href="/test/edit/{{ result.id }}">[EDIT]</a> <br>
+                <a href="/test/{{ result.id }}">{{ result.title }}</a> <a href="/test/edit/{{ result.id }}">[EDIT]</a> <a href="/test/delete/{{ result.id }}">[DELETE]</a> <br>
 
             {% endfor %}
         </div>

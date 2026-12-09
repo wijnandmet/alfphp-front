@@ -36,7 +36,7 @@ class TestController
         // 2. save
         $result = TestModel::fill($validated);
 
-        redirect('/')->with(['success' => 'Opgeslagen']);
+        redirect('/test')->with(['success' => 'Opgeslagen']);
     }
 
     public function edit(TestModel $test):string {
@@ -50,6 +50,12 @@ class TestController
         // 2. save
         $result = $test->save($validated);
 
-        redirect('/')->with(['success' => 'Opgeslagen']);
+        redirect('/test')->with(['success' => 'Opgeslagen']);
+    }
+
+    public function destroy(TestModel $test):void {
+        $test->delete();
+
+        redirect('/test')->with(['success' => 'Verwijderd']);
     }
 }

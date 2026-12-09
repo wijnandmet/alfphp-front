@@ -2,13 +2,7 @@
 My own PHP framework (small and simple)
 
 ### Open Tasks
-- [ ] Models/database-systeem
-  - [x] SELECT (models)
-  - [ ] SAVE (INSERT/UPDATE)
-  - [ ] DELETE
 - [ ] CSRF-tokens
-- [ ] old() data
-- [ ] redirect
 - [ ] Route-groups
 - [ ] Middleware (oid?)
 - [ ] Files opslaan / bekijken / download
@@ -22,3 +16,9 @@ My own PHP framework (small and simple)
 - [x] Vite gebruiken
 - [x] php toolman database:update aanmaken (ipv migrations)
 - [x] Validatie
+- [x] old() data
+- [x] redirect
+- [ ] Models/database-systeem
+  - [x] SELECT (models)
+  - [x] SAVE (INSERT/UPDATE)
+  - [x] DELETE
