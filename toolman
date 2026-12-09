@@ -13,15 +13,15 @@ $options = [
     'serve',
     'install',
     'make:module',
-    'make:migration',
-    'migrate',
-    'migrate:reverse'
+    'make:database-update',
+    'database:update',
+    'database:reverse-last-update'
 ];
 
 $result = false;
 foreach ($options AS $option) {
     if (isset($argv[0]) && $option === $argv[0]) {
-        // make:migration -> MakeMigration
+        // make:database-update -> MakeDatabaseUpdate
         $class = '\\ALF\\Toolman\\Actions\\' . str_replace(' ', '', ucwords(str_replace([':', '-'], ' ', $option)));
 
         if (class_exists($class)) {
