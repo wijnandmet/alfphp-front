@@ -6,9 +6,9 @@ My own PHP framework (small and simple)
   - [x] SELECT (models)
   - [ ] SAVE (INSERT/UPDATE)
   - [ ] DELETE
-- [ ] php toolman database:update aanmaken (ipv migrations)
-- [ ] Validatie
 - [ ] CSRF-tokens
+- [ ] old() data
+- [ ] redirect
 - [ ] Route-groups
 - [ ] Middleware (oid?)
 - [ ] Files opslaan / bekijken / download
@@ -20,3 +20,5 @@ My own PHP framework (small and simple)
 - [x] Languages
 - [x] View-templates --> TWIG!
 - [x] Vite gebruiken
+- [x] php toolman database:update aanmaken (ipv migrations)
+- [x] Validatie
