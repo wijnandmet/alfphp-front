@@ -7,4 +7,6 @@ use ALF\Request;
 
 Route::group(function() {
     Route::resource('/test', \App\controllers\TestController::class);
-})->prefix('/cms')->guard(\App\guards\ExampleGuard::class);
+})->guard(\App\guards\ExampleGuard::class);
+
+Route::fallback(\App\controllers\TestController::class, 'index');
