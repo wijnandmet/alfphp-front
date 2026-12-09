@@ -11,6 +11,10 @@
 <body>
 
 <main>
+    {% if messages('success') %}
+        <p class="success">{{ messages('success') }}</p>
+    {% endif %}
+
    {% block main %}{% endblock %}
 </main>
 

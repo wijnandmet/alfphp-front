@@ -33,9 +33,9 @@ class TestController
 
     public function store(TestValidation $validation):void {
         $validated = $validation->execute();
-
-        // 1. validations
         // 2. save
-        // 3. redirect
+        $result = TestModel::fill($validated);
+
+        redirect('/')->with(['success' => 'Opgeslagen']);
     }
 }

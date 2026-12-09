@@ -22,6 +22,6 @@ return [
         'confirmed' => 'De bevestiging van :field komt niet overeen.',
         'same' => 'Het veld :field moet overeenkomen met :param1.',
         'different' => 'Het veld :field moet verschillen van :param1.',
-        'unique' => 'Het veld :field is al in gebruik.',
+        'unique' => 'De waarde van :field bestaat al.',
     ]
 ];
