@@ -3,10 +3,9 @@ My own PHP framework (small and simple)
 
 ### Open Tasks
 - [ ] CSRF-tokens
-- [ ] Route-groups
-- [ ] Middleware (oid?)
 - [ ] Files opslaan / bekijken / download
 - [ ] pagination ->limit(\$perPage, (\$currentPage - 1) * \$perPage);
+- [ ] eenvoudige auth() en inlog/registratie functionaliteit
 
 ### Completed Tasks
 - [x] Routes (basis)
@@ -18,7 +17,9 @@ My own PHP framework (small and simple)
 - [x] Validatie
 - [x] old() data
 - [x] redirect
-- [ ] Models/database-systeem
+- [x] Route-groups
+- [x] Middleware (oid?)
+- [x] Models/database-systeem
   - [x] SELECT (models)
   - [x] SAVE (INSERT/UPDATE)
   - [x] DELETE

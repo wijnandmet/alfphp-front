@@ -6,6 +6,7 @@
 {% block main %}
 
     <form action="" method="POST">
+        {{ csrf_field()|raw }}
 
         {% for error in errors %}
             <p>{{ error }}</p>
