@@ -8,7 +8,7 @@ export default defineConfig(({ mode }) => {
 
 	return {
 
-		root: 'App/assets',
+		root: 'app/assets',
 
 		build: {
 
@@ -26,8 +26,8 @@ export default defineConfig(({ mode }) => {
 
 			rollupOptions: {
 				input: {
-					app: path.resolve(__dirname, 'App/assets/js/app.js'),
-					app_css: path.resolve(__dirname, 'App/assets/css/app.css'),
+					app: path.resolve(__dirname, 'app/assets/js/app.js'),
+					app_css: path.resolve(__dirname, 'app/assets/css/app.css'),
 				},
 
 				output: {

@@ -1,19 +1,53 @@
 <?php
-ob_start();
+require __DIR__ . '/vendor/autoload.php';
+
+$envFile = getcwd() . '/.env';
+if (is_file($envFile)) {
+    env(null, parse_ini_file($envFile));
+}
+
 $arguments = $argv;
 array_shift($argv);
 
-switch($argv[0]) {
-    case 'serve':
-        shell_exec('php -S localhost:8001 router.php');
+$options = [
+    'serve',
+    'install',
+    'make:module',
+    'make:migration',
+    'migrate',
+    'migrate:reverse'
+];
+
+$result = false;
+foreach ($options AS $option) {
+    if (isset($argv[0]) && $option === $argv[0]) {
+        // make:migration -> MakeMigration
+        $class = '\\ALF\\Toolman\\Actions\\' . str_replace(' ', '', ucwords(str_replace([':', '-'], ' ', $option)));
+
+        if (class_exists($class)) {
+            $obj = new $class;
+            $obj->handle(...array_slice($argv, 1));
+            $result = true;
+            break;
+        }
+
+        $class = '\\App\\Toolman\\Actions\\' . str_replace(' ', '', ucwords(str_replace([':', '-'], ' ', $option)));
+        if (class_exists($class)) {
+            $obj = new $class;
+            $obj->handle(...array_slice($argv, 1));
+            $result = true;
+            break;
+        }
+
+        echo 'Class ' . $class . ' not found.';
+        $result = true;
         break;
-    case 'install':
-        shell_exec('cd public && ln -s ../storage 2>&1');
-        ob_end_clean();
-        echo 'Installation is successful';
-    case 'make:module':
-        break;
-    default:
-        echo 'No command has been given';
-        break;
+    }
 }
+
+if (!$result) {
+    echo 'No command has been given';
+}
+
+echo "\n\n";
+?>

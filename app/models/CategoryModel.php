@@ -1,8 +1,8 @@
 <?php
 
-namespace App\Models;
+namespace App\models;
 
-use ALF\Database\Model;
+use ALF\database\Model;
 
 class CategoryModel extends Model
 {

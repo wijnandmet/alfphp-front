@@ -10,7 +10,7 @@
   "autoload": {
     "psr-4": {
       "ALF\\": "packages/wijnandmet/alfphp-framework/src/",
-      "App\\": "App/"
+      "App\\": "app/"
     }
   },
   "authors": [
