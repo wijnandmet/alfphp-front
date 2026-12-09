@@ -11,6 +11,8 @@
 <body>
 
 <main>
+    <h1>{{ title ?? '' }}</h1>
+
     {% if messages('success') %}
         <p class="success">{{ messages('success') }}</p>
     {% endif %}

@@ -38,4 +38,18 @@ class TestController
 
         redirect('/')->with(['success' => 'Opgeslagen']);
     }
+
+    public function edit(TestModel $test):string {
+        return view('edit')
+            ->with(['test' => $test])
+            ->render();
+    }
+
+    public function update(TestModel $test, TestValidation $validation):void {
+        $validated = $validation->execute();
+        // 2. save
+        $result = $test->save($validated);
+
+        redirect('/')->with(['success' => 'Opgeslagen']);
+    }
 }

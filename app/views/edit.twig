@@ -1,0 +1,18 @@
+{% extends 'base.twig' %}
+
+{% set title = 'Edit formulier' %}
+{% block main %}
+
+
+    <form action="" method="POST">
+
+        {% for error in errors %}
+            <p>{{ error }}</p>
+        {% endfor %}
+
+        <input type="text" name="title" value="{{ old('title') ?? test.title }}">
+        {% if errors('title') %} {{  errors('title') }} {%  endif %}
+
+        <button type="submit">Opslaan</button>
+    </form>
+{% endblock %}

@@ -1,6 +1,9 @@
 {% extends 'base.twig' %}
+
+
+{% set title = 'Test berichten' %}
+
 {% block main %}
-        <h1>Welcome</h1>
         <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. A aspernatur at corporis cumque cupiditate dignissimos dolores excepturi explicabo hic nulla recusandae, sit, tempora temporibus tenetur vero! Ab illo magnam rerum.</p>
 
 
@@ -8,10 +11,13 @@
         <div>
             {% for result in results %}
 
-                <a href="/test/{{ result.id }}">{{ result.title }}</a><br>
+                <a href="/test/{{ result.id }}">{{ result.title }}</a> <a href="/test/edit/{{ result.id }}">[EDIT]</a> <br>
 
             {% endfor %}
         </div>
     {% endif %}
+
+    <br>
+    <a href="/test/create">[CREATE]</a>
 
 {% endblock %}
