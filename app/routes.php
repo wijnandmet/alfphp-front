@@ -1,7 +1,6 @@
 <?php
 
 use ALF\Routes\Route;
-use ALF\Request;
 
 //Route::apiResource('/test', \App\Controllers\TestController::class)->withoutCsrf();
 

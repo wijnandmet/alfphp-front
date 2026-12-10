@@ -16,7 +16,11 @@ $options = [
     'make:database-update',
     'database:update',
     'database:reverse-last-update',
-    'route:list'
+    'route:list',
+    'route:cache',
+    'view:cache',
+    'cache:status',
+    'cache:clear'
 ];
 
 $result = false;
