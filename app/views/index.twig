@@ -11,7 +11,12 @@
         <div>
             {% for result in results %}
 
-                <a href="/test/{{ result.id }}">{{ result.title }}</a> <a href="/test/edit/{{ result.id }}">[EDIT]</a> <a href="/test/delete/{{ result.id }}">[DELETE]</a> <br>
+                <a href="/test/{{ result.id }}">{{ result.title }}</a>
+                {% if result.category %}[{{ result.category.title }}]{% endif %}
+                {% for cat in result.categories %}
+                    <em>[{{ cat.title }}]</em>#
+                {% endfor %}
+                <a href="/test/edit/{{ result.id }}">[EDIT]</a> <a href="/test/delete/{{ result.id }}">[DELETE]</a> <br>
 
             {% endfor %}
         </div>

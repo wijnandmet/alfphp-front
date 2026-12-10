@@ -1,8 +1,8 @@
 <?php
 
-namespace App\models;
+namespace App\Models;
 
-use ALF\database\Model;
+use ALF\Database\Model;
 
 class TestModel extends Model
 {
@@ -14,5 +14,9 @@ class TestModel extends Model
 
     public function category() {
         return $this->hasOne(CategoryModel::class);
+    }
+
+    public function categories() {
+        return $this->hasManyThrough(CategoryModel::class, TestCategoryModel::class);
     }
 }

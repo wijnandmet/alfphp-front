@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-use ALF\Route;
+use ALF\Routes\Route;
 use ALF\Languages;
 
 try {

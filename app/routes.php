@@ -1,14 +1,14 @@
 <?php
 
-use ALF\Route;
+use ALF\Routes\Route;
 use ALF\Request;
 
-//Route::apiResource('/test', \App\controllers\TestController::class)->withoutCsrf();
+//Route::apiResource('/test', \App\Controllers\TestController::class)->withoutCsrf();
 
 Route::group(function() {
-    Route::resource('/test', \App\controllers\TestController::class);
-})->guard(\App\guards\ExampleGuard::class);
+    Route::resource('/test', \App\Controllers\TestController::class);
+})->guard(\App\Guards\ExampleGuard::class);
 
 \ALF\Auth::loadRoutes();
 
-Route::fallback(\App\controllers\TestController::class, 'index');
+Route::fallback(\App\Controllers\TestController::class, 'index');

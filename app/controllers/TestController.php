@@ -1,9 +1,9 @@
 <?php
 
-namespace App\controllers;
+namespace App\Controllers;
 
-use ALF\database\Query;
-use App\models\TestModel;
+use ALF\Database\Query;
+use App\Models\TestModel;
 use App\Validations\TestValidation;
 
 class TestController
@@ -12,6 +12,7 @@ class TestController
     {
         $r = TestModel::model()
             ->where('title', '%e%', 'LIKE')
+            ->with(['category', 'categories'])
             ->paginate(5);
 
         return view('index')
@@ -36,7 +37,7 @@ class TestController
         // 2. save
         $result = TestModel::fill($validated);
 
-        redirect('/test')->with(['success' => 'Opgeslagen']);
+        redirect('/test')->with(['success' => 'Opgeslagen'])->send();
     }
 
     public function edit(TestModel $test):string {
@@ -50,12 +51,12 @@ class TestController
 
         $test->save($validated);
 
-        redirect('/test')->with(['success' => 'Opgeslagen']);
+        redirect('/test')->with(['success' => 'Opgeslagen'])->send();
     }
 
     public function destroy(TestModel $test):void {
         $test->delete();
 
-        redirect('/test')->with(['success' => 'Verwijderd']);
+        redirect('/test')->with(['success' => 'Verwijderd'])->send();
     }
 }

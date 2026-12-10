@@ -1,14 +1,14 @@
 <?php
 
-namespace App\models;
+namespace App\Models;
 
-use ALF\database\Model;
+use ALF\Database\Model;
 
 class CategoryModel extends Model
 {
-    private $table = 'categories';
+    public string $table = 'categories';
 
-    private $columns = [
+    public array $columns = [
         'title' => ['type' => 'varchar', 'maxlength' => 255, 'minlength' => 0, 'nullable' => false, 'default' => null],
     ];
 
@@ -16,5 +16,10 @@ class CategoryModel extends Model
     public function test()
     {
         return $this->hasOne(TestModel::class);
+    }
+
+    public function tests()
+    {
+        return $this->hasMany(TestModel::class);
     }
 }

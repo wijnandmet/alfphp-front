@@ -1,14 +1,14 @@
 <?php
-namespace App\guards;
+namespace App\Guards;
 
-use ALF\Guard;
+use ALF\Guards\Guard;
 
 class ExampleGuard extends Guard {
 
     public function handle($continue) {
         // doe iets voor de controller, bv. checken of de user ingelogd is:
         // if (!isset($_SESSION['user'])) {
-        //     redirect('/login');
+        //     redirect('/login')->send();
         // }
 
         return $continue();

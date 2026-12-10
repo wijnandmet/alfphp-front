@@ -1,8 +1,8 @@
 <?php
 
-namespace App\models;
+namespace App\Models;
 
-use ALF\database\Model;
+use ALF\Database\Model;
 
 class UserModel extends Model
 {

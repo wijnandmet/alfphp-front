@@ -2,7 +2,6 @@
 My own PHP framework (small and simple)
 
 ### Open Tasks
-- [ ] Verbeteren code door AI
 - [ ] Testen
 
 ### Completed Tasks
@@ -23,5 +22,5 @@ My own PHP framework (small and simple)
   - [x] DELETE
 - [x] CSRF-tokens
 - [x] pagination ->limit(\$perPage, (\$currentPage - 1) * \$perPage);
-- [ ] Files opslaan / bekijken / download
-- [ ] eenvoudige auth() en inlog/registratie functionaliteit
+- [x] Files opslaan / bekijken / download
+- [x] eenvoudige auth() en inlog/registratie functionaliteit
