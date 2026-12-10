@@ -9,4 +9,6 @@ Route::group(function() {
     Route::resource('/test', \App\controllers\TestController::class);
 })->guard(\App\guards\ExampleGuard::class);
 
+\ALF\Auth::loadRoutes();
+
 Route::fallback(\App\controllers\TestController::class, 'index');

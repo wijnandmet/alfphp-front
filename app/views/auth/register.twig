@@ -1,0 +1,36 @@
+{% extends 'base.twig' %}
+
+{% set title = 'Registreren' %}
+
+{% block main %}
+    <form action="/register" method="POST">
+        {{ csrf_field()|raw }}
+
+        <p>
+            <label>Naam</label><br>
+            <input type="text" name="name" value="{{ old('name') }}" required>
+            {% if errors('name') %}<br><small>{{ errors('name') }}</small>{% endif %}
+        </p>
+
+        <p>
+            <label>E-mail</label><br>
+            <input type="email" name="email" value="{{ old('email') }}" required>
+            {% if errors('email') %}<br><small>{{ errors('email') }}</small>{% endif %}
+        </p>
+
+        <p>
+            <label>Wachtwoord</label><br>
+            <input type="password" name="password" required>
+            {% if errors('password') %}<br><small>{{ errors('password') }}</small>{% endif %}
+        </p>
+
+        <p>
+            <label>Wachtwoord bevestigen</label><br>
+            <input type="password" name="password_confirmation" required>
+        </p>
+
+        <button type="submit">Registreren</button>
+    </form>
+
+    <p>Al een account? <a href="/login">Inloggen</a></p>
+{% endblock %}

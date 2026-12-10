@@ -12,7 +12,7 @@ class TestController
     {
         $r = TestModel::model()
             ->where('title', '%e%', 'LIKE')
-            ->get();
+            ->paginate(5);
 
         return view('index')
             ->with(['results' => $r])
@@ -47,8 +47,8 @@ class TestController
 
     public function update(TestModel $test, TestValidation $validation):void {
         $validated = $validation->execute();
-        // 2. save
-        $result = $test->save($validated);
+
+        $test->save($validated);
 
         redirect('/test')->with(['success' => 'Opgeslagen']);
     }

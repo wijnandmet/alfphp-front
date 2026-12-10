@@ -23,5 +23,7 @@ return [
         'same' => 'Het veld :field moet overeenkomen met :param1.',
         'different' => 'Het veld :field moet verschillen van :param1.',
         'unique' => 'De waarde van :field bestaat al.',
+        'file' => 'Het veld :field moet een geldig geüpload bestand zijn.',
+        'mimes' => 'Het veld :field moet een bestand zijn van het type: :param1.',
     ]
 ];
